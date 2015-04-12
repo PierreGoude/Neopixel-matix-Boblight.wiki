@@ -4,7 +4,7 @@ You need:
 <p>1. respberry pi 2 with kody installed 
 <p>2. boblight and boblighthd installed
 <p>3. arduino
-<p>4. Adafruit NeoPixel NeoMatrix 8x8 - 64 RGB LED Pixel Matrix
+<p>4. Adafruit NeoPixel Shield for Arduino - 40 RGB LED Pixel Matrix
 </p>
 <p>
 load the ino file to your arduino.
