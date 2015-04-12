@@ -12,4 +12,5 @@ load the confile to rasperry pi.  tex \\kodi\Userdata\addon_data\service.multime
 Connect everything and reload<p>
 To re-program leds follow boblight hscan vscan map below.
 ![](http://www.webbhatt.com/images/Neopixel-matrix-boblight.jpg)
+![](http://www.adafruit.com/images/1200x900/1487-00.jpg)
 </p>
