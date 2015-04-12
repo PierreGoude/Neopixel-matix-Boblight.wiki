@@ -1,9 +1,9 @@
 Welcome to the Neopixel-matix-Boblight wiki!
 <p>
 You need:
-<p>1. respberry pi 2 with kody installed 
+<p>1. Raspberry pi 2 with Kody installed 
 <p>2. boblight and boblighthd installed
-<p>3. arduino
+<p>3. Arduino uno
 <p>4. Adafruit NeoPixel Shield for Arduino - 40 RGB LED Pixel Matrix
 </p>
 <p>
