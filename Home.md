@@ -9,6 +9,6 @@ You need:
 <p>
 load the inifile to your arduino.
 load the confile to rasperry pi.  tex \\kodi\Userdata\addon_data\service.multimedia.boblightd\<p>
-connect everything and reload
+Connect everything and reload
 ![](http://www.webbhatt.com/images/Neopixel-matrix-boblight.jpg)
 </p>
