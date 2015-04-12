@@ -7,7 +7,7 @@ You need:
 <p>4. Neopxelpatrix
 </p>
 <p>
-load the inifile to your arduino.
+load the ino file to your arduino.
 load the confile to rasperry pi.  tex \\kodi\Userdata\addon_data\service.multimedia.boblightd\<p>
 Connect everything and reload<p>
 ![](http://www.webbhatt.com/images/Neopixel-matrix-boblight.jpg)
