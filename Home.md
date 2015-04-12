@@ -1,10 +1,10 @@
 Welcome to the Neopixel-matix-Boblight wiki!
 <p>
 You need:
-1. respberry pi 2 with kody installed 
-2. boblight and boblighthd installed
-3. arduino
-4. Neopxelpatrix
+<p>1. respberry pi 2 with kody installed 
+<p>2. boblight and boblighthd installed
+<p>3. arduino
+<p>4. Neopxelpatrix
 </p>
 <p>
 load the inifile to your arduino.
