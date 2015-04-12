@@ -10,5 +10,6 @@ You need:
 load the ino file to your arduino.
 load the confile to rasperry pi.  tex \\kodi\Userdata\addon_data\service.multimedia.boblightd\<p>
 Connect everything and reload<p>
+To re-program leds follow boblight hscan vscan map below.
 ![](http://www.webbhatt.com/images/Neopixel-matrix-boblight.jpg)
 </p>
